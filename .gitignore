@@ -1,0 +1,9 @@
+[oa]bj/
+[Bb]in/
+dist/
+.vscode/
+.idea/
+*.user
+*.swp
+*.lock
+.DS_Store
