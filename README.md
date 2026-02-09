@@ -1,5 +1,7 @@
 # DuckRace - Game Đua Vịt Trực Tuyến
 
+![DuckRace Demo](wwwroot/demo.png)
+
 Chào mừng bạn đến với **DuckRace**, một trò chơi chọn người chiến thắng ngẫu nhiên cực kỳ thú vị và trực quan.
 
 ## 🚀 Truy cập ứng dụng
@@ -33,4 +35,4 @@ Yêu cầu cài đặt [.NET SDK](https://dotnet.microsoft.com/download).
 3. Truy cập địa chỉ `http://localhost:5102`.
 
 ---
-*Phát triển bởi locdevs.*
+
